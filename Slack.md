@@ -13,3 +13,4 @@
 - [[qa-team|slack-qa-team]]
 - [[random|slack-random]]
 - [[techbookfest|slack-techbookfest]]
+- [[vivliostyle-pub|slack-vivliostyle-pub]]
