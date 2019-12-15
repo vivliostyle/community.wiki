@@ -1,5 +1,6 @@
 # meeting-log
 
+- [[2019-12-07|slack-meeting-log-2019-12-07]]
 - [[2019-11-03|slack-meeting-log-2019-11-03]]
 - [[2019-10-05|slack-meeting-log-2019-10-05]]
 - [[2019-09-27|slack-meeting-log-2019-09-27]]
