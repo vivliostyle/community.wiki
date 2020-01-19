@@ -1,5 +1,8 @@
 # techbookfest
 
+- [[2020-01-15|slack-techbookfest-2020-01-15]]
+- [[2020-01-07|slack-techbookfest-2020-01-07]]
+- [[2019-12-16|slack-techbookfest-2019-12-16]]
 - [[2019-11-07|slack-techbookfest-2019-11-07]]
 - [[2019-11-05|slack-techbookfest-2019-11-05]]
 - [[2019-10-01|slack-techbookfest-2019-10-01]]
