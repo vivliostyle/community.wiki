@@ -47,7 +47,7 @@ Vivliostyle Foundation は、2018年3月に Trim-marks 社がオープンソー�
 
 はい。[Vivliostyle Viewer](https://github.com/vivliostyle/vivliostyle/tree/master/packages/viewer) および [Vivliostyle Print](https://github.com/vivliostyle/vivliostyle-print) は、クライアントサイドのブラウザ上で独立したプログラムとして動作するものなので、サーバーサイドのプログラムやクライアントサイドの別のプログラムがプロプライエタリであっても、組み合わせて利用することが可能です。
 
-Vivliostyle (Viewer/Print) を改変して利用することも、改変したソースコードを公開するならば可能です。ただし、AGPL である Vivliostyle のプログラムと、それを呼び出すプロプライエタリなプログラムとがそれぞれ独立を保った形でコミュニケートするような形で利用する必要があります。
+Vivliostyle (Viewer/Print) を改変して利用することも、改変したソースコードを公開するならば可能です。ただし、AGPL である Vivliostyle のプログラムと、それを呼び出すプロプライエタリなプログラムとがそれぞれ独立を保った形でコミュニケートする必要があります。
 
 参照（GNUライセンスFAQ）:
 - [GPLの及ぶプラグインをロードするように設計された不自由なプログラムをリリースすることはできるでしょうか?](https://www.gnu.org/licenses/gpl-faq.html#NFUseGPLPlugins)
