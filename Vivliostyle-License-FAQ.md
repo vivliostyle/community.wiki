@@ -42,7 +42,7 @@ See (GNU License FAQ):
 
 ## Can I use Vivliostyle Viewer or Vivliostyle Print by calling it from a commercial Web application?
 
-Yes. [Vivliostyle Viewer](https://github.com/vivliostyle/vivliostyle/tree/master/packages/viewer) and [Vivliostyle Print](https://github.com/vivliostyle/vivliostyle-print) run as a separate program on the client-side browser, and so can be used in combination with server-side programs or other client-side programs even if they are proprietary.
+Yes. [Vivliostyle Viewer](https://github.com/vivliostyle/vivliostyle/tree/master/packages/viewer) and [Vivliostyle Print](https://github.com/vivliostyle/vivliostyle-print) run as an independent program on the client-side browser, and so can be used in combination with server-side programs or other client-side programs even if they are proprietary.
 
 It is also possible to modify Viviostyle (Viewer/Print) if the modified source code is published. However, the AGPL Viviostyle program and the proprietary program that calls it must not share complex data structures.
 
@@ -53,7 +53,7 @@ See (GNU License FAQ):
 
 ## Can I use Vivliostyle CLI on the server side?
 
-Yes. [Vivliostyle CLI](https://github.com/vivliostyle/vivliostyle-cli) can be called by another server-side program, and the calling program can be proprietary, as long as each runs as a separate program.
+Yes. [Vivliostyle CLI](https://github.com/vivliostyle/vivliostyle-cli) can be called by another server-side program, and the calling program can be proprietary, as long as each runs as an independent program.
 
 
 ## What restrictions should I be aware of when using Vivliostyle for commercial use?
