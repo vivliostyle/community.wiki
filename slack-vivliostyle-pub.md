@@ -1,5 +1,14 @@
 # vivliostyle-pub
 
+- [[2020-02-09|slack-vivliostyle-pub-2020-02-09]]
+- [[2020-02-02|slack-vivliostyle-pub-2020-02-02]]
+- [[2020-02-01|slack-vivliostyle-pub-2020-02-01]]
+- [[2020-01-31|slack-vivliostyle-pub-2020-01-31]]
+- [[2020-01-30|slack-vivliostyle-pub-2020-01-30]]
+- [[2020-01-28|slack-vivliostyle-pub-2020-01-28]]
+- [[2020-01-27|slack-vivliostyle-pub-2020-01-27]]
+- [[2020-01-25|slack-vivliostyle-pub-2020-01-25]]
+- [[2020-01-22|slack-vivliostyle-pub-2020-01-22]]
 - [[2020-01-17|slack-vivliostyle-pub-2020-01-17]]
 - [[2020-01-14|slack-vivliostyle-pub-2020-01-14]]
 - [[2020-01-13|slack-vivliostyle-pub-2020-01-13]]

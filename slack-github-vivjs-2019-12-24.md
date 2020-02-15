@@ -1,7 +1,0 @@
-# 2019-12-24
-
-|Time (UTC)|Icon|Name|Message|
-|---|---|---|---|
-|<span id="1577165314.008100">05:28</span>|![](https://avatars.slack-edge.com/2018-05-07/358852351649_8f87398fd85694b35722_72.png)|GitHub|<blockquote>*<https://github.com/vivliostyle/vivliostyle-cli/compare/6e917f25d023...09b820fee36c|3 new commits> pushed to <https://github.com/vivliostyle/vivliostyle-cli/tree/master|`master`>*<br><https://github.com/vivliostyle/vivliostyle-cli/commit/0134d03281a21b3268f17631bbc6719bb4050229|`0134d032`> - fix: better error handling<br><https://github.com/vivliostyle/vivliostyle-cli/commit/03c26e5fcee239727062a8b7d5c8d8be8a30443e|`03c26e5f`> - fix(preview): show dedicated error if input doesn't exists<br><https://github.com/vivliostyle/vivliostyle-cli/commit/09b820fee36cdf214ffda8bf5b641b3584993e33|`09b820fe`> - Merge pull request #29 from vivliostyle/handle-errors</blockquote>|
-|<span id="1577165315.008200">05:28</span>|![](https://avatars.slack-edge.com/2018-05-07/358852351649_8f87398fd85694b35722_72.png)|GitHub|Pull request merged by spring-raining<blockquote>[vivliostyle/vivliostyle-cli] #29 fix: better error handling</blockquote>|
-|<span id="1577165564.008300">05:32</span>|![](https://avatars.slack-edge.com/2018-05-07/358852351649_8f87398fd85694b35722_72.png)|GitHub|<blockquote>Deleted branch <https://github.com/vivliostyle/vivliostyle-cli/tree/handle-errors|`handle-errors`></blockquote>|

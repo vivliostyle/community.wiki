@@ -1,5 +1,17 @@
 # techbookfest
 
+- [[2020-02-15|slack-techbookfest-2020-02-15]]
+- [[2020-02-12|slack-techbookfest-2020-02-12]]
+- [[2020-02-11|slack-techbookfest-2020-02-11]]
+- [[2020-02-10|slack-techbookfest-2020-02-10]]
+- [[2020-02-09|slack-techbookfest-2020-02-09]]
+- [[2020-02-08|slack-techbookfest-2020-02-08]]
+- [[2020-02-06|slack-techbookfest-2020-02-06]]
+- [[2020-02-05|slack-techbookfest-2020-02-05]]
+- [[2020-02-03|slack-techbookfest-2020-02-03]]
+- [[2020-02-01|slack-techbookfest-2020-02-01]]
+- [[2020-01-22|slack-techbookfest-2020-01-22]]
+- [[2020-01-21|slack-techbookfest-2020-01-21]]
 - [[2020-01-15|slack-techbookfest-2020-01-15]]
 - [[2020-01-07|slack-techbookfest-2020-01-07]]
 - [[2019-12-16|slack-techbookfest-2019-12-16]]

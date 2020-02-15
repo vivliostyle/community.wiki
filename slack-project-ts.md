@@ -1,5 +1,6 @@
 # project-ts
 
+- [[2020-01-21|slack-project-ts-2020-01-21]]
 - [[2019-10-10|slack-project-ts-2019-10-10]]
 - [[2019-08-20|slack-project-ts-2019-08-20]]
 - [[2019-08-16|slack-project-ts-2019-08-16]]
