@@ -8,6 +8,7 @@
 - [[issues|slack-issues]]
 - [[meeting-log|slack-meeting-log]]
 - [[oss-license|slack-oss-license]]
+- [[project-markupdown|slack-project-markupdown]]
 - [[project-ts|slack-project-ts]]
 - [[q-and-a|slack-q-and-a]]
 - [[qa-team|slack-qa-team]]
