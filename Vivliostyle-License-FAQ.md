@@ -1,4 +1,4 @@
-# Vivliostyle License FAQ (Draft)
+# Vivliostyle License FAQ
 
 ## What open source license does Vivliostyle use?
 
