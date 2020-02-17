@@ -77,3 +77,5 @@ Vivliostyle を AGPL ライセンスに従いながら商用利用する上で�
 
 - Vivliostyle を改変して配布する場合（注意：Webサイトでの利用も含まれます）、改変した Vivliostyle のソースコードを公開する必要があります。
 - Vivliostyle を組み込んで単一の結合したプログラムとして動作するものを作成して配布する場合は、その全体のソースコードを AGPL ライセンスで公開する必要があります。
+- Vivliostyle のソースコードを改変する場合は、ソースファイルのヘッダーコメントにあるコピーライトの記述を保持してください。「Copyright 2013 Google, Inc.」の記述があるソースファイルには元プロジェクトである "Adapt" 由来のソースコードが含まれており、その元ソースコードは Apache License 2.0 の適用を受けます。[README](https://github.com/vivliostyle/vivliostyle/blob/master/README.md) や [LISENCE](https://github.com/vivliostyle/vivliostyle/blob/master/LICENSE.md) ファイルの次の記述を保持してください:
+    > Vivliostyle is implemented based on [Peter Sorotokin's EPUB Adaptive Layout implementation](https://github.com/sorotokin/adaptive-layout), which is licensed under [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
