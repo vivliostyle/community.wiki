@@ -1,4 +1,4 @@
-# Vivliostyle のライセンスについての FAQ （草案）
+# Vivliostyle のライセンスについての FAQ
 
 ## Vivliostyle のオープンソース・ライセンスの種類は？
 
