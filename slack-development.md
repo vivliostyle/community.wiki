@@ -1,5 +1,10 @@
 # development
 
+- [[2020-03-15|slack-development-2020-03-15]]
+- [[2020-03-13|slack-development-2020-03-13]]
+- [[2020-03-12|slack-development-2020-03-12]]
+- [[2020-03-07|slack-development-2020-03-07]]
+- [[2020-03-06|slack-development-2020-03-06]]
 - [[2020-02-09|slack-development-2020-02-09]]
 - [[2020-02-06|slack-development-2020-02-06]]
 - [[2020-02-02|slack-development-2020-02-02]]

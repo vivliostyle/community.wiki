@@ -7,6 +7,7 @@
 - [[general|slack-general]]
 - [[issues|slack-issues]]
 - [[meeting-log|slack-meeting-log]]
+- [[meetup|slack-meeup]]
 - [[oss-license|slack-oss-license]]
 - [[project-markupdown|slack-project-markupdown]]
 - [[project-ts|slack-project-ts]]
