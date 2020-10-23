@@ -138,5 +138,3 @@ W3Cによる出版物マニフェスト（出版物に含まれるファイル�
 ### Vivliostyle の新しいプロジェクト「Vivliostyle Pub」との関係は？
 
 この公衆衛生教科書・報告書のプロジェクトと、Vivliostyle の新しいプロジェクト「Vivliostyle Pub」は直接の関係は今のところないですが、いろいろ参考になりそうです。
-
-Vivliostyle Pub については、また別の発表で。
