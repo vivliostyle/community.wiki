@@ -56,6 +56,8 @@ https://vivliostyle.org/ja/blog/2020/04/10/tib-book-against-covid19/
 - (動画) The Future Open Book: Rapid publishing for public health books against COVID-19  
   https://www.youtube.com/watch?v=eOcl9O_qPN8
 
+[![The Future Open Book: Rapid publishing for public health books against COVID-19](http://img.youtube.com/vi/eOcl9O_qPN8/0.jpg)](http://www.youtube.com/watch?v=eOcl9O_qPN8 "The Future Open Book: Rapid publishing for public health books against COVID-19")
+
 説明:
 
 > オープンアクセスのマルチフォーマットブックの制作ワークフローを完全に自動化し、電子書籍、プリントオンデマンド、スクリーンPDF、ウェブブック、ウェブサイト、相互運用可能なソースを制作・配布するために克服すべき障壁について、2つのケーススタディを紹介します。
