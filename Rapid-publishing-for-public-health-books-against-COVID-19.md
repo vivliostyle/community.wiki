@@ -105,7 +105,11 @@ https://vivliostyle.org/ja/blog/2020/04/10/tib-book-against-covid19/
 
 ### About Fidus Writer and Vivliostyle Project
 
-ここで原稿執筆・リアルタイム共同編集のツールとして使われているのは、[Fidus Writer](https://www.fiduswriter.org/) という学術出版用のオンライン・エディターです。そのオープンソースの開発者は Vivliostyle Foundation の理事のひとりでもある Johannes Wilm です。
+ここで原稿執筆・リアルタイム共同編集のツールとして使われているのは、[Fidus Writer](https://www.fiduswriter.org/) という学術出版用のオンライン・エディターです。（このオープンソースの開発者は Vivliostyle Foundation の理事のひとりでもある Johannes Wilm です。）
+
+Fidus Writerで編集作業中の動画:
+
+[![Fidus Writer (Real-time academic word processor) screen recording](http://img.youtube.com/vi/OJV4hfutpDI/0.jpg)](http://www.youtube.com/watch?v=OJV4hfutpDI "Fidus Writer (Real-time academic word processor) screen recording")
 
 Vivliostyle と Fidus Writer（また、その開発者の Johannes）との関係については、次の記事をご覧ください：
 
