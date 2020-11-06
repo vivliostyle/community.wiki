@@ -18,15 +18,15 @@
 
 - 印刷用と閲覧用の2種類のPDFを出力できること
 - 印刷用PDFは PDF/X-1a 対応
-  - CMYK可能: Vivliostyle CLI (press-ready)に実装済み
-  - グレースケール可能: Vivliostyle CLI にオプション追加必要
+  - CMYK可能: Vivliostyle CLI (press-ready)に実装済み✅
+  - グレースケール可能: Vivliostyle CLI にオプション追加必要🔧
 - PDF Bookmarks（しおり）による目次付き
-  - Vivliostyle CLI に実装済み
+  - Vivliostyle CLI に実装済み✅
 - 縦書きの場合、右綴じの設定に
-  - Vivliostyle CLI に処理追加必要
+  - Vivliostyle CLI に処理追加必要🔧
 - 閲覧用PDFはテキストがアクセシブルであること
   - Chrome出力PDFの漢字が康熙部首に化ける問題の解決が必須
-    - Vivliostyle CLI に処理追加、あるいはChromeが修正されるか見極め
+    - 🌟Vivliostyle CLI に処理追加🔧　あるいはChromeが修正されるか見極め
 
 ### EPUB
 
@@ -54,6 +54,7 @@
   - WebBookをソースとしてEPUBを生成
   - EPUBの内容文書はXHTML(拡張子 .xhtml)、WebBookは HTML(拡張子 .html)
     - EPUB生成のときに機械的に HTML→XHTML 変換
+    - 🌟要議論：WebBookもEPUBと同様にXHTMLファイルにするか？　メリットとデメリット
   - EPUBの "package.opf" ファイルは出版物マニフェストファイル "publication.json" の内容などから変換して生成
 - PDF出力との関係
   - WebBookをソースとしてVivliostyleで組版してPDFを生成
@@ -82,16 +83,19 @@
   - ch4.html
   - afterword.html
   - colophon.html
-- styles/
+- images/
+  - cover.jpg
+  - fig1.png
+  - photo1.jpg
+- themes/
   - css/
     - style.css
     - print.css
   - fonts/
     - foobar.woff
-- images/
-  - cover.jpg
-  - fig1.png
-  - photo1.jpg
+
+🌟 「🌟要議論：WebBookもEPUBと同様にXHTMLファイルにする」方式を採用するなら、 `html/` のところは次のEPUBの例の `xhtml/` と同じものに変わる
+
 
 ### EPUB のファイルとディレクトリ構造の例
 
@@ -109,18 +113,19 @@
   - ch4.xhtml
   - afterword.xhtml
   - colophon.xhtml
-- styles/
+- images/
+  - cover.jpg
+  - fig1.png
+  - photo1.jpg
+- themes/
   - css/
     - style.css
     - print.css
   - fonts/
     - foobar.woff
-- images/
-  - cover.jpg
-  - fig1.png
-  - photo1.jpg
 
 EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実行を行ったときのみ。EPUBの内容のファイルはEPUBパッケージ(.epub)作成のためにWebBookから変換して生成するだけであり、GitHubリポジトリへの保存は不要。
+
 
 ### 原稿ファイル類のディレクトリ構造の例
 
@@ -128,7 +133,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
 - README.md
 - LICENSE
 - vivliostyle.config.js
-- manuscript/
+- text/
   - cover.md
   - titlepage.md
   - foreword.md
@@ -139,19 +144,19 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
   - ch4.md
   - afterword.md
   - colophon.md
-- styles/
+- images/
+  - cover.jpg
+  - fig1.png
+  - photo1.jpg
+- themes/
   - scss/
     - style.scss
     - print.scss
     - _variables.scss
   - fonts/
     - foobar.woff
-- images/
-  - cover.jpg
-  - fig1.png
-  - photo1.jpg
 
-これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにします。そのため、このファイルとディレクトリ構造とWebBook のファイルとディレクトリ構造は、一緒に合わさったものになります（`manuscript/` に原稿、`html/` に変換後のHTMLファイル、など）。v1では、同じGitHubリポジトリ上のデフォルトブランチに、ソースと成果物の両方を同時に保存することだけを想定します。
+これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。そのため、このファイルとディレクトリ構造とWebBook のファイルとディレクトリ構造は、一緒に合わさったものになる（`text/` に原稿、`html/` に変換後のHTMLファイル、など）。v1では、同じGitHubリポジトリ上のデフォルトブランチに、ソースと成果物の両方を同時に保存することだけを想定する。
 
 
 
@@ -161,23 +166,23 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
 
 以下、Vivliostyle Pubサイトにユーザーがアクセスして、執筆・編集作業を開始するまでの処理：
 
-- ユーザーがVivliostyle PubサイトにアクセスするとGitHubでログイン
+- ユーザーがVivliostyle PubサイトにアクセスするとGitHubでログイン✨
   - GitHub連携がまだされていないユーザーに対して、GitHub連携の案内
-    - GitHubアカウントを持っていないユーザーに対して、その作成方法の案内
+    - GitHubアカウントを持っていないユーザーに対して、その作成方法の案内🔰
     - GitHub Appsのインストール処理
   - GitHubアカウントでログイン
     - ユーザーはログアウトしないでブラウザを閉じた場合、次に開くと最初からログイン状態となる
   - ログイン後の画面は、ユーザーの出版プロジェクトの一覧（すでにあれば）と新規出版プロジェクト作成のメニュー
-- 出版プロジェクトの一覧：ユーザーのGitHubリポジトリのうちVivliostyle Pub用のリポジトリ（出版プロジェクト）があれば一覧
+- 出版プロジェクトの一覧：ユーザーのGitHubリポジトリのうちVivliostyle Pub用のリポジトリ（出版プロジェクト）があれば一覧✨
   - ユーザーが書き込み権限を持つ他のアカウントや組織のリポジトリも対象とできること（共同編集を可能に）
   - Vivliostyle Pub用のリポジトリの判定
     - デフォルトブランチのルートディレクトリにファイル `vivliostyle.config.js` が存在すること
       - Vivliostyle CLI 用のプロジェクト（Create Book で生成されたものなど）も Vivliostyle Pub 用に移行可能とする
-  - 一覧にはリポジトリ名と出版物のタイトル（`vivliostyle.config.js` から取得）を表示
+  - 一覧にはリポジトリ名と出版物のタイトル（`vivliostyle.config.js` から取得）を表示✨
     - 一覧の順番は更新が最新のものから
   - 出版プロジェクトを一覧から選択して開くと文書編集画面となる
     - 前回に開いたままで終了している場合は、最初から開いた状態（前回の作業状態）に
-- 新規出版プロジェクト作成
+- 新規出版プロジェクト作成💪
   - 最初に出版プロジェクト名（＝GitHubリポジトリ名）を入力
     - GitHub APIでリポジトリ生成
   - 以下の設定項目を入力または選択（設定はあとからも変更可能）
@@ -189,17 +194,20 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
     - package.json
     - README.md
     - LICENSE
-    - styles/ --スタイルテーマからコピーされたスタイルシート
-    - manuscript/ --原稿(.md)を置く
+    - themes/ --スタイルテーマからコピーされたスタイルシート
+    - text/ --原稿(.md)を置く
     - images/ --アップロードされた画像がここに保存される
 
 
 
-## 原稿ファイルの作成
+## 原稿ファイルの作成と追加
 
-新規出版プロジェクト作成時、スタイルテーマに含まれる原稿テンプレートを使い原稿ファイル(.md)を生成。
+- 新規出版プロジェクト作成時、スタイルテーマに含まれる原稿テンプレートにより原稿ファイル(.md)を生成💪
+  - 🌟要検討：スタイルテーマの原稿テンプレートの仕様
 
-例：manuscript/document-1.md
+例：text/document-1.md
+
+
 
 
 ## 出版物の構成要素の作成
@@ -233,7 +241,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
 ## 原稿編集画面とプレビュー
 
 - プレビュー画面を確認しながらMarkdown入力・編集ができる
-- デフォルトのプレビュー画面は、変換されたHTMLをブラウザでスクロール表示
+- 🌟デフォルトのプレビュー画面は、変換されたHTMLをブラウザでスクロール表示✨
   - 現在編集中の原稿ファイル(.md)から変換されたHTMLのみ一度にプレビュー表示
   - 編集中の箇所が表示されるようにプレビューを自動スクロール
 - CSS組版ページ・プレビューモードに切り替えることができる
