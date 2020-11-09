@@ -54,21 +54,23 @@
   - WebBookをソースとしてEPUBを生成
   - EPUBの内容文書はXHTML(拡張子 .xhtml)、WebBookは HTML(拡張子 .html)
     - EPUB生成のときに機械的に HTML→XHTML 変換
-    - 🌟要議論：WebBookもEPUBと同様にXHTMLファイルにするか？　メリットとデメリット
+    - ✔︎議論済み：WebBookもEPUBと同様にXHTMLファイルにするか？→しない。XHTMLはWebで扱いづらいデメリット
   - EPUBの "package.opf" ファイルは出版物マニフェストファイル "publication.json" の内容などから変換して生成
 - PDF出力との関係
   - WebBookをソースとしてVivliostyleで組版してPDFを生成
 - WebBookの公開
-  - GitHubリポジトリ上にWebBookは作られるので、ユーザーがリポジトリを公開の設定にすることでWebBookの公開が可能
-    - 例：ユーザーがGitHubページ公開の設定にした場合、`https://<user>.github.io/<repository>/` に公開され、Webページとして閲覧可能
+  - WebBookをGitHubページにより公開することが可能
+    - 例：ユーザーがGitHubページ公開の設定にした場合、`https://<user>.github.io/<repository>/WebBook/` に公開され、Webページとして閲覧可能
       - Vivliostyle Viewer でCSS組版結果を閲覧可能
-        - `https://vivliostyle.org/viewer/#src=https://<user>.github.io/<repository>/&bookMode=true`
+        - `https://vivliostyle.org/viewer/#src=https://<user>.github.io/<repository>/WebBook/&bookMode=true`
 
 
 
 ## ファイルとディレクトリ構造
 
 ### WebBook のファイルとディレクトリ構造の例
+
+dist/WebBook/ ディレクトリ以下に次の配置:
 
 - index.html
 - publication.json
@@ -83,7 +85,7 @@
   - ch4.html
   - afterword.html
   - colophon.html
-- images/
+- assets/
   - cover.jpg
   - fig1.png
   - photo1.jpg
@@ -94,10 +96,10 @@
   - fonts/
     - foobar.woff
 
-🌟 「🌟要議論：WebBookもEPUBと同様にXHTMLファイルにする」方式を採用するなら、 `html/` のところは次のEPUBの例の `xhtml/` と同じものに変わる
-
 
 ### EPUB のファイルとディレクトリ構造の例
+
+dist/EPUB/ ディレクトリ以下に次の配置:
 
 - mimetype
 - META-INF/container.xml
@@ -113,7 +115,7 @@
   - ch4.xhtml
   - afterword.xhtml
   - colophon.xhtml
-- images/
+- assets/
   - cover.jpg
   - fig1.png
   - photo1.jpg
@@ -124,16 +126,18 @@
   - fonts/
     - foobar.woff
 
-EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実行を行ったときのみ。EPUBの内容のファイルはEPUBパッケージ(.epub)作成のためにWebBookから変換して生成するだけであり、GitHubリポジトリへの保存は不要。
+EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実行を行ったときのみ。EPUBの内容のファイルはEPUBパッケージ(.epub)作成のためにWebBookから変換して生成する。
 
 
 ### 原稿ファイル類のディレクトリ構造の例
+
+リポジトリのルートに次の配置:
 
 - package.json
 - README.md
 - LICENSE
 - vivliostyle.config.js
-- text/
+- content/
   - cover.md
   - titlepage.md
   - foreword.md
@@ -144,7 +148,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
   - ch4.md
   - afterword.md
   - colophon.md
-- images/
+- assets/
   - cover.jpg
   - fig1.png
   - photo1.jpg
@@ -156,7 +160,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
   - fonts/
     - foobar.woff
 
-これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。そのため、このファイルとディレクトリ構造とWebBook のファイルとディレクトリ構造は、一緒に合わさったものになる（`text/` に原稿、`html/` に変換後のHTMLファイル、など）。v1では、同じGitHubリポジトリ上のデフォルトブランチに、ソースと成果物の両方を同時に保存することだけを想定する。
+これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。
 
 
 
@@ -195,8 +199,8 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
     - README.md
     - LICENSE
     - themes/ --スタイルテーマからコピーされたスタイルシート
-    - text/ --原稿(.md)を置く
-    - images/ --アップロードされた画像がここに保存される
+    - content/ --原稿(.md)を置く
+    - assets/ --アップロードされた画像がここに保存される
 
 
 
@@ -204,7 +208,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
 
 - 新規出版プロジェクト作成時、スタイルテーマに含まれる原稿テンプレートにより原稿ファイル(.md)を生成💪
   - 🌟要検討：スタイルテーマの原稿テンプレートの仕様
-  - 生成されるファイルの例： text/document-1.md
+  - 生成されるファイルの例： content/document-1.md
 - 原稿ファイルの追加や構成変更💪
   - 原稿ファイルの追加
     - 本の構成要素の種別を指定
@@ -328,11 +332,11 @@ EPUBでは `epub:type` 属性で、Web出版物では `role` 属性でそれぞ�
 
 - 画像の挿入をUIのメニューからできるようにする
   - 画像ファイルを指定してアップロード
-    - `images/` ディレクトリ内に格納される
+    - `assets/` ディレクトリ内に格納される
       - 🌟要検討：ユーザーがサブディレクトリを指定できる機能
   - 画像キャプションの入力
   - マークダウンに反映される
-    - 例: `![画像キャプション](../images/画像ファイル.png)`
+    - 例: `![画像キャプション](../assets/画像ファイル.png)`
 - アップロードされた画像の管理機能
   - 追加、削除、ファイル名変更、上書き更新
 
@@ -351,7 +355,12 @@ EPUBでは `epub:type` 属性で、Web出版物では `role` 属性でそれぞ�
 
 ## PDF出力
 
-
+✍️
 
 ## EPUB出力
 
+✍️
+
+## GitHub Pages での公開
+
+✍️
