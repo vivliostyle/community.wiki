@@ -70,8 +70,6 @@
 
 ### WebBook のファイルとディレクトリ構造の例
 
-dist/WebBook/ ディレクトリ以下に次の配置:
-
 - index.html
 - publication.json
 - html/
@@ -98,8 +96,6 @@ dist/WebBook/ ディレクトリ以下に次の配置:
 
 
 ### EPUB のファイルとディレクトリ構造の例
-
-dist/EPUB/ ディレクトリ以下に次の配置:
 
 - mimetype
 - META-INF/container.xml
@@ -160,7 +156,10 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
   - fonts/
     - foobar.woff
 
-これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。
+これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。  
+そのため、このファイルとディレクトリ構造とWebBookのファイルとディレクトリ構造は、一緒に合わさったものになる（`content/` に原稿、`html/` に変換後のHTMLファイル、など）。  
+WebBookの公開用のビルドのときには、WebBook に含めるファイルとディレクトリだけを公開用の場所にコピーすることになる。  
+次のIssueの議論を参照: https://github.com/vivliostyle/vivliostyle-pub/issues/55
 
 
 
