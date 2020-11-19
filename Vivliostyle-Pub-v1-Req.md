@@ -72,7 +72,7 @@
 
 - index.html
 - publication.json
-- html/
+- content/
   - cover.html
   - titlepage.html
   - foreword.html
@@ -99,28 +99,29 @@
 
 - mimetype
 - META-INF/container.xml
-- package.opf
-- xhtml/
-  - cover.xhtml
-  - titlepage.xhtml
-  - foreword.xhtml
-  - toc.xhtml
-  - ch1.xhtml
-  - ch2.xhtml
-  - ch3.xhtml
-  - ch4.xhtml
-  - afterword.xhtml
-  - colophon.xhtml
-- assets/
-  - cover.jpg
-  - fig1.png
-  - photo1.jpg
-- themes/
-  - css/
-    - style.css
-    - print.css
-  - fonts/
-    - foobar.woff
+- EPUB/
+  - package.opf
+  - content/
+    - cover.xhtml
+    - titlepage.xhtml
+    - foreword.xhtml
+    - toc.xhtml
+    - ch1.xhtml
+    - ch2.xhtml
+    - ch3.xhtml
+    - ch4.xhtml
+    - afterword.xhtml
+    - colophon.xhtml
+  - assets/
+    - cover.jpg
+    - fig1.png
+    - photo1.jpg
+  - themes/
+    - css/
+      - style.css
+      - print.css
+    - fonts/
+      - foobar.woff
 
 EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実行を行ったときのみ。EPUBの内容のファイルはEPUBパッケージ(.epub)作成のためにWebBookから変換して生成する。
 
@@ -157,7 +158,7 @@ EPUBの内容を生成するのは、ユーザーがEPUBエクスポートを実
     - foobar.woff
 
 これら原稿ファイル群（出版物のソース）からWebBook（成果物）のHTMLファイル群への変換は、原稿ファイルの更新があるたびに行われるようにする。  
-そのため、このファイルとディレクトリ構造とWebBookのファイルとディレクトリ構造は、一緒に合わさったものになる（`content/` に原稿、`html/` に変換後のHTMLファイル、など）。  
+そのため、このファイルとディレクトリ構造とWebBookのファイルとディレクトリ構造は、一緒に合わさったものになる（`content/` に原稿ファイル(.md)と変換後のHTMLファイルの両方、など）。  
 WebBookの公開用のビルドのときには、WebBook に含めるファイルとディレクトリだけを公開用の場所にコピーすることになる。  
 次のIssueの議論を参照: https://github.com/vivliostyle/vivliostyle-pub/issues/55
 
