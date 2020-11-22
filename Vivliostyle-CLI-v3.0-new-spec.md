@@ -1,4 +1,6 @@
-# Vivliostyle CLI v3.0 new spec (WIP)
+# Vivliostyle CLI v3.0 new spec (draft, WIP)
+
+(Please review and comment to https://github.com/vivliostyle/vivliostyle-cli/issues/86 )
 
 ## Purpose
 
