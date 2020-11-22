@@ -7,6 +7,7 @@ Welcome to the Vivliostyle wiki!
 ## Vivliostyle development notes
 
 - [[Vivliostyle Pub v1 Req]]
+- [[Vivliostyle CLI v3.0 new spec]]
 
 ## Other materials
 
