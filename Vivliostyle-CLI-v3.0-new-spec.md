@@ -2,6 +2,8 @@
 
 (Please review and comment to https://github.com/vivliostyle/vivliostyle-cli/issues/86 )
 
+（この仕様案は変更予定です。議論中の最新仕様はこの[issue](https://github.com/vivliostyle/vivliostyle-cli/issues/86)のコメントを参照ください。）
+
 ## Purpose
 
 Revise the Vivliostyle CLI v3.0 spec to solve the issues found in the previous V3.0.0-pre-releases.  
