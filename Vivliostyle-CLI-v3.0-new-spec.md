@@ -1,8 +1,7 @@
-# Vivliostyle CLI v3.0 new spec (draft, WIP)
+# Vivliostyle CLI v3.0 new spec (obsolete draft)
 
-(Please review and comment to https://github.com/vivliostyle/vivliostyle-cli/issues/86 )
-
-（この仕様案は変更予定です。議論中の最新仕様はこの[issue](https://github.com/vivliostyle/vivliostyle-cli/issues/86)のコメントを参照ください。）
+### This draft is obsolete
+このドラフト案は、[v3.0.0-pre.4](https://github.com/vivliostyle/vivliostyle-cli/tree/v3.0.0-pre.4) 当時に書かれたものです。その後、https://github.com/vivliostyle/vivliostyle-cli/issues/86 の議論で仕様が改良されてv3.0が完成してます。[最新版のREADME](https://github.com/vivliostyle/vivliostyle-cli/blob/main/README.md) をご覧ください。
 
 ## Purpose
 
